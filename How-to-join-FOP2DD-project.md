@@ -1,3 +1,6 @@
+<aside class="notice">Notice: this project used to be on CodePlex and this document needs a rewrite. If you want to "join"
+ simply submit a PR 😉</aside>
+
 Fop2DD is an open-source, collaborative project. We always welcome new developers who want to join the project, contribute code and new features.
 
 ## There are two ways to submit code for potential inclusion:
